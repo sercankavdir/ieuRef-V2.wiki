@@ -10,6 +10,9 @@
 <a href="https://ibb.co/FY6tNDH"><img src="https://i.ibb.co/2MqBmkZ/Ekran-Al-nt-s-1.png" alt="Ekran-Al-nt-s-1" border="0"></a>
 
 ***
+## Select a Bibtex and Import into the ieuRef
+<a href="https://ibb.co/nkWsy3J"><img src="https://i.ibb.co/3hJybfZ/sleecttt.png" alt="sleecttt" border="0"></a>
+***
 ## Creating a New Entry
 #####  Selecting Bibtex Type
 
@@ -18,3 +21,11 @@
 #####  Fill Required Fields
 <a href="https://ibb.co/NCgqG3q"><img src="https://i.ibb.co/F3k1dW1/333-Al-nt-s.png" alt="333-Al-nt-s" border="0"></a>
 
+***
+
+## Filter Entries
+<a href="https://ibb.co/jbzHkgT"><img src="https://i.ibb.co/KbDmxFX/filter.png" alt="filter" border="0"></a>
+
+***
+## Declare Same Authors
+<a href="https://ibb.co/G5SQqFF"><img src="https://i.ibb.co/6WC0kNN/Ekrasdaasdasdan-Al-nt-s.png" alt="Ekrasdaasdasdan-Al-nt-s" border="0"></a>
