@@ -4,23 +4,17 @@
 
  _**Download ieuRef**_
 
+# Screenshots of ieuRef
+## ieuRef Main Screen
+
+<a href="https://ibb.co/FY6tNDH"><img src="https://i.ibb.co/2MqBmkZ/Ekran-Al-nt-s-1.png" alt="Ekran-Al-nt-s-1" border="0"></a>
+
 ***
+## Creating a New Entry
+#####  Selecting Bibtex Type
 
+<a href="https://ibb.co/7k5fmxG"><img src="https://i.ibb.co/hYj6zxK/2222.png" alt="2222" border="0"></a>
 
-##  What is ieuRef?
- This project will be a bibliography record manager for BibTeX formatted files. BibTeX provides tags for articles, journals, dissertations, book chapters, and other published documents. Compared to other related software in the market; this product is aimed to be simpler, more efficient, lightweight and user-friendly.
-##  Targeted Audience
-
- This project's target group will be academicians, researchers, authors, and other publishers.
-
-##  Scope of the Project
- The main purpose of the project is to make bibliography records more reachable for publishers and to facilitate the creation of new Bib-TeX les. Also, the program will suggest solutions to existing products'problems such as using various strings for the same author when searching(i.e. Kaya Oğuz, Kaya Oguz) that produce different search results. It will provide all BibTeX tags for the users. Other software in the market supports not only BibTeX records but also other types of files however, this project will only work for BibTeX while providing all of the features that the users need for bibliography managing.
-
-##  Screen Shots of the ieuRef
-
-
-
-
-
-
+#####  Fill Required Fields
+<a href="https://ibb.co/NCgqG3q"><img src="https://i.ibb.co/F3k1dW1/333-Al-nt-s.png" alt="333-Al-nt-s" border="0"></a>
 
