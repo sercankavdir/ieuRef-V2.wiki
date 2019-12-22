@@ -29,3 +29,6 @@
 ***
 ## Declare Same Authors
 <a href="https://ibb.co/G5SQqFF"><img src="https://i.ibb.co/6WC0kNN/Ekrasdaasdasdan-Al-nt-s.png" alt="Ekrasdaasdasdan-Al-nt-s" border="0"></a>
+***
+## Search Entries
+<a href="https://ibb.co/r5c8TfG"><img src="https://i.ibb.co/QYCSzjF/Ekran-Al-nt-s.png" alt="Ekran-Al-nt-s" border="0"></a>
