@@ -5,7 +5,7 @@
 
  A Bibliography Record Manager Application
 
-[Download ieuRef](https://dosya.co/84rlpifaefsn/ieuRef-setup.exe.html)
+[Download ieuRef](https://wetransfer.com/downloads/7d58c3b6666bf72633bde84b758634c220191223064418/8eb8bf)
 
 
 ***
